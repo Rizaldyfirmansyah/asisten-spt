@@ -1,0 +1,253 @@
+id,kategori,pertanyaan,jawaban_acuan,jawaban,status,skor_manual
+Q01,K1,Kenapa sekarang lapor SPT tahunan nggak bisa lewat DJP Online lagi?,"Mulai tahun pajak 2025, pelaporan SPT Tahunan sudah tidak menggunakan DJP Online lagi dan dialihkan ke laman Coretax, sehingga wajib pajak perlu mengaktifkan akun Coretax-nya.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Konteks yang diberikan hanya menjelaskan bahwa pelaporan SPT Tahunan kini dilakukan melalui Coretax DJP, tetapi tidak menyebutkan alasan mengapa DJP Online tidak lagi digunakan [S1].
+
+Jika Anda membutuhkan informasi lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,1
+Q02,K1,Kode otorisasi DJP itu sebenarnya dipakai buat apa sih?,"Kode otorisasi adalah alat verifikasi dan autentikasi untuk melakukan tanda tangan elektronik saat penandatanganan SPT, penerbitan bukti potong, dan permohonan lainnya. Permintaannya dilakukan setelah login lewat menu Portal Saya.","Kode otorisasi DJP digunakan sebagai tanda tangan elektronik yang diterbitkan oleh DJP untuk keperluan autentikasi dan verifikasi dokumen perpajakan, termasuk penyampaian SPT Tahunan [S1][S2]. Seluruh dokumen perpajakan yang dihasilkan melalui sistem Coretax DJP wajib ditandatangani secara elektronik menggunakan Kode Otorisasi/Sertifikat Elektronik (KO/SE) [S3].
+
+Jika informasi yang Anda butuhkan tidak ditemukan, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,2
+Q03,K1,Data apa aja yang harus diisi waktu aktivasi akun Coretax?,"Pada laman Permintaan Akses Digital, isi NIK, email, dan nomor telepon yang sudah terdaftar dalam administrasi perpajakan, lalu ambil foto selfie pada tampilan Verifikasi Identitas.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Saya sarankan untuk menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk informasi lebih lanjut.",not_found,0
+Q04,K1,"Katanya aktivasi akun Coretax ada batas waktunya sampai akhir Desember, beneran?",Tidak benar. Aktivasi akun dan permohonan kode otorisasi DJP tidak memiliki batas waktu dan bisa dilakukan kapan saja sebelum memanfaatkan layanan Coretax.,"Tidak benar. Aktivasi akun dan permohonan kode otorisasi DJP **tidak memiliki batas waktu**. Anda dapat melakukannya kapan saja sebelum memanfaatkan layanan Coretax, misalnya sebelum menyampaikan SPT Tahunan [S1]. Sebagai catatan, batas akhir penyampaian SPT Tahunan orang pribadi untuk tahun pajak 2025 adalah paling lambat 31 Maret 2026 [S3].",answered,2
+Q05,K1,"Dulu saya sudah pernah pakai DJP Online, terus gimana caranya dapat password Coretax?","Akun wajib pajak yang sudah pernah mengakses DJP Online sudah teraktivasi, jadi cukup memperoleh kata sandi Coretax lewat 'Lupa kata sandi?' di coretaxdjp.pajak.go.id dengan ID Pengguna berupa NIK, lalu ikuti tautan yang dikirim lewat email atau SMS untuk membuat kata sandi.","Berdasarkan konteks yang diberikan, untuk wajib pajak yang sudah pernah mengakses DJP Online, akun DJP Online yang sudah aktif tidak perlu melakukan aktivasi ulang. [S1]
+
+Untuk log in pertama kali di Coretax DJP, Anda cukup melakukan perubahan kata sandi melalui menu “ubah kata sandi” di tautan https://coretaxdjp.pajak.go.id. [S1]
+
+Jadi, Anda tidak perlu membuat password baru, tetapi cukup mengubah kata sandi melalui menu tersebut. [S1]
+
+Jika informasi tersebut kurang jelas, Anda dapat menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,1
+Q06,K1,"Habis aktivasi, password Coretax-nya dikirim ke mana ya?","Periksa email untuk mendapatkan Surat Penerbitan Akun Wajib Pajak yang memuat kata sandi sementara, dan pastikan email tersebut berasal dari domain @pajak.go.id.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan untuk menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q07,K1,Cara ngecek kode otorisasi saya sudah valid atau belum gimana?,"Buka menu Portal Saya - Profil Saya, pilih sub-menu Nomor Identifikasi Eksternal, lalu klik tab Digital Certificate. Jika Status Kepemilikan invalid, klik Periksa Status; setelah berhasil statusnya berubah menjadi Valid.","Untuk mengecek status Kode Otorisasi/Sertifikat Digital Anda, ikuti langkah berikut:
+
+1. Buka akun Coretax DJP Anda. [S1]
+2. Masuk ke menu **Portal Saya** lalu pilih **Profil Saya**. [S1]
+3. Pilih sub-menu **Nomor Identifikasi Eksternal**. [S1]
+4. Klik tab **Digital Certificate**. [S1]
+5. Periksa bagian **Status Kepemilikan**. [S1]
+   - Jika statusnya **invalid**, geser ke kanan menuju kolom **Aksi**, lalu klik tombol **Periksa Status**. [S1]
+   - Jika muncul notifikasi sukses, klik tombol **Menghasilkan**. [S1]
+   - Jika muncul notifikasi belum berhasil, ulangi proses permintaan kode otorisasi. [S1]
+6. Setelah berhasil, Status Kepemilikan akan berubah menjadi **Valid**. [S1]
+
+Jika informasi ini kurang jelas, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,2
+Q08,K1,Bedanya kode otorisasi sama sertifikat elektronik apa?,"Kode otorisasi adalah tanda tangan elektronik yang diterbitkan oleh DJP, sedangkan sertifikat elektronik diterbitkan oleh penyelenggara sertifikat elektronik (PSrE). Jika tidak punya sertifikat elektronik PSrE, wajib pajak dapat memakai KO DJP sebagai penggantinya.","Kode Otorisasi dan Sertifikat Elektronik adalah dua alat verifikasi yang berbeda untuk menandatangani dokumen elektronik perpajakan:
+
+1. **Kode Otorisasi** adalah alat verifikasi dan autentikasi yang digunakan Wajib Pajak untuk melakukan Tanda Tangan Elektronik **tidak tersertifikasi**, dan diterbitkan oleh Direktorat Jenderal Pajak (DJP). [S1]
+2. **Sertifikat Elektronik** adalah sertifikat elektronik yang memuat Tanda Tangan Elektronik dan identitas, diterbitkan oleh **Penyelenggara Sertifikasi Elektronik** (bukan DJP). [S1]
+
+Perbedaan utama:
+- **Penerbit**: Kode Otorisasi diterbitkan DJP, sedangkan Sertifikat Elektronik diterbitkan Penyelenggara Sertifikasi Elektronik. [S1]
+- **Jenis tanda tangan**: Kode Otorisasi digunakan untuk Tanda Tangan Elektronik tidak tersertifikasi, sedangkan Sertifikat Elektronik digunakan untuk Tanda Tangan Elektronik tersertifikasi. [S1][S2]
+- **Cara perolehan**: Kode Otorisasi diterbitkan bersamaan dengan persetujuan dan aktivasi Akun Wajib Pajak, sedangkan Sertifikat Elektronik harus dimohonkan secara terpisah kepada Penyelenggara Sertifikasi Elektronik. [S2]
+
+Untuk Wajib Pajak orang pribadi, penandatanganan dokumen elektronik dapat menggunakan salah satu dari keduanya, yaitu Sertifikat Elektronik atau Kode Otorisasi. [S2]",answered,2
+Q09,K1,"Kalau saya belum aktivasi akun Coretax, apa ruginya buat bukti potong dari kantor?",Bukti potong PPh yang dibuat pemberi penghasilan dengan data NPWP sementara tidak akan terkirim ke akun penerima penghasilan dan tidak akan otomatis terisi dalam SPT tahunan. Selain itu ada risiko tidak dapat menyampaikan SPT tahunan.,"Berdasarkan sumber resmi yang menjadi acuan asisten ini, jika Anda belum melakukan aktivasi akun Coretax, maka akan ada kendala dalam proses pembuatan bukti potong oleh pemberi penghasilan (kantor). [S1]
+
+Akibatnya, bukti potong PPh yang dibuat dengan data NPWP sementara tidak akan terkirim ke akun Anda sebagai penerima penghasilan, dan tidak akan otomatis terisi dalam SPT Tahunan PPh Anda. [S1][S2]
+
+Jadi, aktivasi akun Coretax adalah langkah awal yang penting agar bukti potong dari kantor bisa masuk ke akun Anda dan terisi otomatis di SPT Tahunan. [S2]",answered,2
+Q10,K1,Login ke Coretax itu pakai user ID apa?,"ID Pengguna diisi dengan NIK/NPWP 16 digit, lalu masukkan kata sandi, pilih bahasa, isi kode keamanan (captcha), dan klik Login.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan untuk menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q11,K2,"Waktu buat konsep SPT, pilih model Normal atau Pembetulan?","Pilih 'Normal' untuk pelaporan pertama kali, dan 'Pembetulan' untuk membetulkan dan menyampaikan kembali SPT yang sudah pernah disampaikan.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q12,K2,"Pas mau kirim SPT muncul peringatan daftar harta belum diisi, harus gimana?","Lampiran I huruf A daftar harta wajib diisi dengan minimal satu data harta, jadi wajib pajak harus mengisi minimal satu data di daftar harta sebelum mengirim SPT.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Namun, berdasarkan konteks yang ada, saya dapat memberikan penjelasan berikut:
+
+Berdasarkan [S1], jika muncul peringatan bahwa daftar harta belum diisi saat akan mengirim SPT, maka wajib pajak **harus mengisi minimal satu data** di daftar harta tersebut [S1]. Lampiran I huruf A (daftar harta) merupakan lampiran yang wajib diisi dengan minimal satu data harta [S1].
+
+Untuk informasi lebih lanjut atau jika mengalami kendala lain, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,1
+Q13,K2,"Bukti potong istri saya ikut masuk ke SPT saya dan bikin kurang bayar, gimana benerinnya?","Jika penghasilan istri hanya dari satu pemberi kerja, data bukti potong istri di Lampiran I bisa dihapus, lalu nilai penghasilan dan pajaknya dipindahkan ke lampiran II bagian penghasilan final dengan jenis penghasilan 'penghasilan istri dari satu pemberi kerja'.","Berdasarkan informasi yang tersedia, begini cara membetulkannya:
+
+1. Jika penghasilan istri Anda hanya dari satu pemberi kerja, data bukti potong istri yang masuk di SPT Anda bisa dihapus. [S1]
+2. Setelah dihapus, pindahkan nilai penghasilan dan nilai pajak yang dipotong sesuai bukti potong tersebut ke **Lampiran II** pada bagian penghasilan final. [S1]
+3. Pilih jenis penghasilan **""penghasilan istri dari satu pemberi kerja""**. [S1]
+
+Dengan begitu, data penghasilan istri tidak lagi menambah penghasilan di Lampiran I (kolom D dan E) yang menyebabkan kurang bayar, melainkan dilaporkan sebagai penghasilan final di Lampiran II. [S1]
+
+Jika masih ragu, Anda bisa menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,2
+Q14,K2,"Kalau SPT saya nihil, tetap harus lapor nggak?","Tetap harus. Meski statusnya nihil (PPh terutang sama dengan kredit pajak yang telah dipotong), wajib pajak tetap memiliki kewajiban menyampaikan SPT Tahunan.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q15,K2,"Saya dokter praktik pakai norma, ada yang harus diurus dulu sebelum lapor SPT?","Wajib pajak pengguna norma wajib melakukan pemberitahuan penggunaan Norma Penghitungan Penghasilan Neto (NPPN) sebelum melaporkan SPT, lewat modul Layanan Wajib Pajak > Buat Permohonan Layanan Administrasi.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q16,K2,"Saya guru les piano, itu dihitung pekerjaan bebas atau kegiatan usaha?","Mengajar piano secara privat atas nama sendiri dianggap jasa sehubungan dengan pekerjaan bebas. Jika membuka tempat kursus dan mempekerjakan guru-guru lain, penghasilannya dikategorikan sebagai penghasilan dari usaha.","Berdasarkan sumber yang saya miliki, jika Anda mengajar piano secara privat untuk dan atas nama Anda sendiri, penghasilan tersebut dianggap sebagai jasa sehubungan dengan **pekerjaan bebas** [S1]. Namun, jika Anda membuka tempat kursus piano dan mempekerjakan orang lain (misalnya guru-guru lain), maka penghasilan tersebut dikategorikan sebagai penghasilan dari **usaha**, bukan pekerjaan bebas [S1][S2].
+
+Jadi, untuk kasus Anda sebagai guru les piano, perlu dilihat apakah Anda mengajar sendiri atau mempekerjakan orang lain. Jika masih sendiri, itu pekerjaan bebas; jika sudah mempekerjakan orang lain, itu kegiatan usaha [S1].
+
+Jika Anda masih ragu dengan kondisi spesifik Anda, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,2
+Q17,K2,Data harta sama utang tahun lalu harus diketik ulang nggak di SPT Coretax?,"Tidak perlu. Coretax punya fitur prefilled: data harta, utang, dan tanggungan dari tahun sebelumnya muncul otomatis, wajib pajak tinggal memperbarui (tambah/hapus) sesuai kondisi akhir tahun pajak.","Tidak perlu diketik ulang. Coretax menyediakan **prepopulasi otomatis** untuk daftar harta/utang, sehingga Anda cukup melakukan **verifikasi dan pemutakhiran data** yang telah dilaporkan di SPT Tahunan sebelumnya [S1]. Untuk harta yang masih ada pada akhir tahun pajak, Anda wajib melakukan **update kelengkapan data** dengan memilih tombol pensil pada tiap-tiap harta tersebut [S3].",answered,2
+Q18,K2,"Saya punya usaha kecil-kecilan, omzet sampai berapa yang masih bebas pajak?","Wajib pajak orang pribadi UMKM mendapat fasilitas bebas pajak untuk omzet sampai Rp500 juta dalam satu tahun; omzet bulanan diisi di Lampiran L3B. Jika omzet belum melampaui angka itu, pajak terutangnya nol.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1][S2][S3] tidak memuat ketentuan mengenai batas omzet yang bebas pajak untuk usaha kecil.
+
+Saya sarankan Anda menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk informasi lebih lanjut.",not_found,0
+Q19,K2,"SPT saya jadi kurang bayar gara-gara salah isi, bisa dibalikin ke konsep nggak?","Bisa. Ubah status dari 'Menunggu Pembayaran' ke 'Konsep' dengan membuka menu Pembayaran > Daftar Kode Billing Belum Dibayar, pilih kode billing yang akan dibatalkan, gulir ke kanan, lalu klik 'Batal'.","Maaf, informasi tersebut tidak ditemukan pada dokumen resmi yang menjadi sumber asisten ini. Silakan hubungi kanal resmi DJP: Kring Pajak 1500200, *live chat* di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q20,K3,"Bukti potong A1 saya bisa didownload sendiri dari Coretax nggak, atau harus minta ke HRD?","Bisa. Wajib Pajak dapat secara mandiri mengunduh dokumen bukti potong yang sudah diterbitkan pemotong pajak melalui portal Wajib Pajak di Coretax, yaitu lewat menu Portal Saya lalu Dokumen Saya.","Berdasarkan informasi yang tersedia, Anda dapat mengunduh sendiri Bukti Potong A1 (BPA1) dari akun Coretax pribadi Anda. [S2]
+
+Berikut langkah-langkahnya:
+
+1.  Login ke akun Coretax Anda menggunakan NIK/NPWP 16 digit dan kata sandi. [S3]
+2.  Pilih menu **Portal Saya**. [S3]
+3.  Pilih **Dokumen Saya**. [S3]
+4.  Pilih lambang panah agar muncul seluruh file dokumen yang tersedia. [S3]
+5.  Pilih file yang akan diunduh, lalu gulir ke kanan untuk menemukan tombol unduh. [S3]
+6.  Pilih **Unduh** untuk mengunduh Dokumen Bukti Potong A1 (BPA1). [S3]
+
+Dengan penerbitan BPA1 di Coretax DJP, data pemotongan PPh Pasal 21 beserta dokumen BPA1 dalam format PDF otomatis dapat diakses oleh Anda pada akun Coretax pribadi, tanpa harus pemberi kerja mengirimkannya secara manual. [S2]",answered,2
+Q21,K3,"Kalau saya cuma dapat bukti potong BP21, data apa yang otomatis masuk ke SPT tahunan saya?","Untuk BP21, sistem Coretax hanya menarik nilai PPh yang dipotong (kredit pajak) secara otomatis ke Lampiran L1 Bagian E. Nilai penghasilannya diinput manual oleh Wajib Pajak di lampiran yang sesuai, kecuali untuk pegawai tidak tetap.","Berdasarkan sumber resmi yang menjadi acuan asisten ini, jika Anda hanya menerima bukti potong BP21, data yang otomatis masuk ke SPT Tahunan Anda adalah:
+
+1. **Penghasilan Neto Dalam Negeri Dari Pekerjaan** akan terisi otomatis (prepopulasi) berdasarkan data penghasilan dalam Bukti Pemotongan (BPA1/BPA2/BP21) dari Pemberi Kerja [S1].
+2. **Daftar Bukti Pemotongan/Pemungutan PPh** akan terisi otomatis berdasarkan seluruh data Bukti Potong yang diterbitkan pemberi penghasilan, termasuk PPh yang telah dipotong [S1].
+
+Catatan: Jika ada penghasilan dari pekerjaan lain yang tidak terprepopulasi otomatis, Anda perlu menambahkannya secara manual [S1].",answered,1
+Q22,K3,"Saya PNS, instansi saya belum bisa terbitin BPA2 di Coretax padahal kantor minta SPT segera dilaporkan. Boleh pakai 1721 A2 dari aplikasi Gaji Web?","Boleh. Jika instansi masih terkendala menerbitkan BP A1/A2 di Coretax dan pegawai sudah harus melapor, pegawai dapat menggunakan Form 1721 A1/A2 dari Aplikasi Gaji Web dengan memasukkan manual nilai penghasilan neto dalam negeri dari pekerjaan dan kredit pajak pada daftar bukti pemotongan/pemungutan PPh.","Berdasarkan informasi yang tersedia, berikut jawabannya:
+
+Ya, Anda diperbolehkan menggunakan Bukti Potong (BP) 1721-A2 dari Aplikasi Gaji Web untuk melaporkan SPT Tahunan PPh OP Anda. [S1][S2]
+
+Hal ini diatur dalam kondisi berikut:
+
+1. Instansi Pemerintah (WP IP) Anda masih mengalami kendala teknis dalam penerbitan BP A1/A2 melalui Coretax DJP. [S1][S2]
+2. Anda sudah harus melaporkan SPT Tahunan PPh OP karena ada batas waktu yang ditetapkan oleh instansi Anda. [S1][S2]
+
+**Cara melaporkannya:**
+- Formulir 1721 A1/A2 yang diunduh dari Aplikasi Gaji Web dapat dilaporkan pada SPT Tahunan PPh OP melalui Coretax DJP dengan cara memasukkan manual (*key in*) nilai penghasilan neto dalam negeri dari pekerjaan dan kredit pajak pada daftar bukti pemotongan/pemungutan PPh. [S1]
+
+**Catatan penting:**
+- Jika instansi Anda kemudian berhasil menerbitkan BP A1/A2 melalui Coretax DJP, Anda disarankan untuk melakukan pembetulan SPT Tahunan PPh OP karena pengkreditan BP A1/A2 dari aplikasi selain Coretax DJP berpotensi tidak diakui sebagai kredit pajak. [S1]
+
+**Saran tambahan:**
+- Jika instansi Anda mengalami kendala teknis, diharapkan instansi Anda menghubungi Kanwil, KPP, dan/atau KP2KP untuk mendapatkan asistensi lebih lanjut. [S2]
+
+---
+
+**Sumber:**
+[S1] Pengumuman PENG-25/PJ.09/2026, poin 5 dan 6
+[S2] Pengumuman PENG-25/PJ.09/2026, poin 3 dan 4",answered,2
+Q23,K3,Bagian D Lampiran 1 (penghasilan neto dari pekerjaan) diisi pakai angka nomor berapa di bukti potong 1721-A1?,"Bagi karyawan dengan satu pemberi kerja, bagian D L1 diisi berdasarkan angka 15 (Jumlah Penghasilan Neto untuk Penghitungan PPh Pasal 21 Setahun/Disetahunkan) pada 1721-A1, atau angka 16 pada 1721-A2.","Bagian D Lampiran 1 SPT Tahunan diisi berdasarkan angka 15 ""Jumlah Penghasilan Neto Untuk Penghitungan PPh Pasal 21 (Setahun/Disetahunkan)"" pada bukti potong 1721-A1. [S1]",answered,2
+Q24,K3,"Status PTKP di bukti potong saya ternyata salah, beda sama kondisi asli saya. Harus gimana?","Jika status PTKP pada bukti potong BPA1/BPA2 tidak sesuai keadaan sebenarnya, wajib pajak perlu berkoordinasi dengan pemberi kerja untuk menyesuaikannya, termasuk bila terjadi kekurangan atau kelebihan potong PPh Pasal 21 karena status PTKP yang tidak sesuai.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Namun, berdasarkan konteks yang ada, jika status PTKP pada bukti potong tidak sesuai dengan keadaan sebenarnya, wajib pajak perlu berkoordinasi dengan pemberi kerja untuk menyesuaikannya, termasuk jika terjadi kekurangan atau kelebihan potong PPh Pasal 21 karena ketidaksesuaian tersebut [S1].
+
+Untuk langkah lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,1
+Q25,K3,Perusahaan memang wajib ngasih bukti potong PPh 21 ke karyawan ya?,Ya. Pemotong pajak wajib membuat bukti pemotongan PPh Pasal 21 dan/atau Pasal 26 dan memberikannya kepada penerima penghasilan yang dipotong pajak.,"Ya, benar. Perusahaan sebagai pemotong pajak wajib memberikan bukti potong PPh 21 kepada karyawan yang dipotong pajaknya. [S2]
+
+Kewajiban tersebut diatur dalam Pasal 4 ayat (1) PER-11/PJ/2025, yang menyatakan bahwa pemotong pajak harus: [S2]
+1. Membuat Bukti Pemotongan Pajak Penghasilan Pasal 21/26. [S2]
+2. Menyerahkan Bukti Pemotongan Pajak Penghasilan Pasal 21/26 kepada pihak yang dipotong (karyawan). [S2]
+3. Melaporkan Bukti Pemotongan Pajak Penghasilan Pasal 21/26 kepada Direktorat Jenderal Pajak menggunakan Surat Pemberitahuan Masa Pajak Penghasilan Pasal 21/26. [S2]
+
+Jadi, bukti potong tersebut penting untuk Anda gunakan sebagai dasar dalam melaporkan SPT Tahunan Anda.",answered,2
+Q26,K3,Biaya jabatan yang ngurangin gaji bruto di bukti potong itu besarnya berapa?,"Biaya jabatan bagi pegawai tetap ditetapkan sebesar 5% dari penghasilan bruto, paling banyak Rp6.000.000 setahun atau paling banyak Rp500.000 sebulan.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1][S2][S3] tidak memuat ketentuan mengenai besaran biaya jabatan yang mengurangi penghasilan bruto pada bukti potong. Saran saya, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk informasi lebih lanjut.",not_found,0
+Q27,K3,Tarif efektif (TER) bulanan PPh 21 itu dibedakan kategorinya berdasarkan apa?,"Tarif efektif bulanan dikategorikan berdasarkan besarnya PTKP sesuai status perkawinan dan jumlah tanggungan Wajib Pajak pada awal tahun pajak, dan terdiri atas kategori A, B, dan C.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1] dan [S2] hanya menyebutkan bahwa tarif efektif bulanan terdiri atas tarif efektif bulanan atau harian, tetapi tidak menjelaskan dasar pengelompokan kategorinya. [S1] juga menyebutkan bahwa tarif efektif bulanan telah mempertimbangkan biaya jabatan, iuran pensiun, dan PTKP, namun tidak merinci kategori pembagiannya.
+
+Saran: silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk informasi lebih lanjut.",not_found,0
+Q28,K3,"Saya nikah di pertengahan tahun, status PTKP saya ikut kondisi kapan?",Penerapan PTKP ditentukan oleh keadaan pada awal tahun pajak atau awal bagian tahun pajak.,"Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1] dan [S2] hanya menjelaskan pengisian PTKP untuk status kawin dengan perpajakan terpisah (PH/MT) dan contoh perhitungan untuk status yang sudah menikah, tetapi tidak mengatur secara spesifik mengenai penentuan status PTKP jika menikah di pertengahan tahun.
+
+Saya sarankan Anda menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk mendapatkan informasi yang lebih akurat.",not_found,0
+Q29,K4,SPT tahunan orang pribadi itu terdiri dari formulir apa aja sih?,"Menurut PER-11/PJ/2025, SPT Tahunan PPh Wajib Pajak orang pribadi terdiri atas induk SPT Tahunan dan lampiran SPT Tahunan, yaitu Lampiran 1 sampai Lampiran 5.","Berdasarkan sumber resmi, secara default formulir yang pertama kali tersedia pada konsep SPT Tahunan PPh Orang Pribadi hanya meliputi formulir **Induk SPT** dan **Lampiran L-1** [S2][S3].",answered,1
+Q30,K4,Lampiran 1 di SPT orang pribadi itu isinya tentang apa?,"Lampiran 1 memuat harta dan utang pada akhir tahun pajak, daftar anggota keluarga yang menjadi tanggungan, penghasilan neto dalam negeri dari pekerjaan, dan daftar bukti pemotongan atau pemungutan PPh.","Lampiran 1 (L-1) pada SPT Tahunan Orang Pribadi berisikan informasi wajib pajak sebagai berikut: [S1]
+
+A. Harta pada Akhir Tahun Pajak
+B. Utang pada Akhir Tahun Pajak
+C. Daftar Anggota Keluarga yang Menjadi Tanggungan
+D. Penghasilan Neto Dalam Negeri dan Pekerjaan
+E. Daftar Bukti Pemotongan/Pemungutan PPh
+
+Lampiran 1 Bagian A (Harta pada Akhir Tahun Pajak) dan Bagian C (Daftar Anggota Keluarga yang Menjadi Tanggungan) wajib diisi oleh semua Wajib Pajak orang pribadi. Jika tidak ada tanggungan, Bagian C diisi dengan tanda hubung (-). [S1]",answered,2
+Q31,K4,Kapan sih SPT dinyatakan tidak lengkap?,"SPT dinyatakan tidak lengkap antara lain jika ada elemen induk SPT yang diisi tidak lengkap dan lampiran SPT yang diwajibkan tidak disampaikan atau diisi tidak lengkap, serta jika keterangan dan/atau dokumen yang harus dilampirkan belum sepenuhnya dilampirkan.","Berdasarkan konteks yang diberikan, SPT Tahunan dinyatakan **tidak benar dan tidak lengkap** jika wajib pajak hanya mengandalkan data prepopulasi (bukti pemotongan yang terisi otomatis) dan langsung melaporkan SPT tanpa menambahkan penghasilan lain yang terkait dengan data bukti potong tersebut. [S1]
+
+Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Jika Anda membutuhkan penjelasan lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q32,K4,Tanggal di bukti penerimaan elektronik (BPE) itu artinya apa?,Tanggal yang tercantum dalam bukti penerimaan elektronik merupakan tanggal SPT tersebut telah lengkap dan dapat diterima sistem administrasi DJP.,Tanggal yang tercantum dalam bukti penerimaan elektronik (BPE) merupakan tanggal Surat Pemberitahuan (SPT) tersebut telah lengkap dan dapat diterima sistem administrasi Direktorat Jenderal Pajak. [S3],answered,2
+Q33,K4,"Kalau seharusnya saya lapor SPT secara elektronik tapi malah nyerahin kertas, tetap dapat bukti terima nggak?","Tidak. Jika Wajib Pajak yang diwajibkan menyampaikan SPT secara elektronik menyampaikannya dengan cara selain elektronik, DJP tidak memberikan bukti penerimaan dan Wajib Pajak dianggap tidak menyampaikan SPT.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1] hanya menyebutkan bahwa SPT yang disampaikan secara langsung diatur dalam Pasal 107, tetapi tidak menjelaskan detail mengenai bukti penerimaan untuk SPT kertas.
+
+Saya sarankan untuk menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk mendapatkan informasi yang lebih akurat.",not_found,0
+Q34,K4,Kok pas buka konsep SPT tahunan di Coretax formulirnya cuma induk sama L-1 doang?,"Secara default, formulir yang pertama kali tersedia pada konsep SPT Tahunan PPh OP hanya meliputi formulir Induk SPT dan Lampiran L-1.","Benar, itu memang pengaturan default di Coretax. Saat pertama kali membuat konsep SPT Tahunan PPh Orang Pribadi, sistem hanya menyediakan dua formulir, yaitu **Induk SPT** dan **Lampiran L-1** [S1][S3]. Formulir lainnya akan muncul atau perlu ditambahkan jika ada data yang mengharuskan, misalnya jika Anda memiliki penghasilan lain atau harta yang perlu dilaporkan. Jadi, tidak perlu khawatir, Anda bisa melanjutkan pengisian pada formulir yang tersedia terlebih dahulu.",answered,2
+Q35,K4,"Habis lapor SPT, bukti penerimaan elektroniknya bisa dilihat lagi di mana?","Setelah lapor, halaman otomatis berpindah ke modul SPT bagian SPT Dilaporkan. Di sana ada pilihan untuk melihat Bukti Penerimaan Elektronik (BPE), mengirim ulang BPE ke email, dan mengunduh PDF induk SPT Tahunan PPh.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q36,K4,Format dan petunjuk pengisian SPT tahunan orang pribadi ada yang berubah nggak lewat PER-12/PJ/2026?,"Ada. PER-12/PJ/2026 mengubah Lampiran huruf G PER-11/PJ/2025, yaitu contoh format dan petunjuk pengisian SPT Tahunan PPh Wajib Pajak Orang Pribadi.","Ya, ada perubahan. Berdasarkan PER-12/PJ/2026, format dan petunjuk pengisian SPT Tahunan PPh Wajib Pajak Orang Pribadi diatur dalam Lampiran huruf G dan ditandai sebagai ""PERUBAHAN"" [S1].",answered,2
+Q37,K4,Aturan PER-12/PJ/2026 soal pelaporan SPT itu mulai berlaku kapan?,PER-12/PJ/2026 tentang perubahan PER-11/PJ/2025 mulai berlaku pada tanggal 1 Oktober 2026.,"Berdasarkan konteks yang diberikan, PER-12/PJ/2026 mulai berlaku pada tanggal 1 Oktober 2026. [S1]",answered,2
+Q38,K5,Batas akhir lapor SPT Tahunan buat karyawan (orang pribadi) itu kapan sih?,"Menurut UU KUP, SPT Tahunan PPh Wajib Pajak orang pribadi disampaikan paling lama 3 (tiga) bulan setelah akhir Tahun Pajak.",Batas akhir pelaporan SPT Tahunan untuk orang pribadi (karyawan) adalah **31 Maret** (3 bulan setelah akhir tahun pajak). [S2],answered,2
+Q39,K5,"Kalau telat lapor SPT Tahunan pribadi, dendanya berapa?","SPT yang tidak disampaikan dalam batas waktu dikenai sanksi administrasi berupa denda, yaitu Rp100.000,00 untuk SPT Tahunan PPh Wajib Pajak orang pribadi.","Berdasarkan informasi pada sumber resmi, sanksi administrasi untuk telat lapor SPT Tahunan adalah denda sebesar **Rp100.000** per bulan, dengan maksimal 24 bulan [S1].",answered,1
+Q40,K5,"SPT saya kurang bayar, boleh lapor dulu baru bayar belakangan?",Tidak. Kekurangan pembayaran pajak yang terutang berdasarkan SPT Tahunan PPh harus dibayar lunas sebelum SPT disampaikan.,"Maaf, informasi tersebut tidak ditemukan pada dokumen resmi yang menjadi sumber asisten ini. Silakan hubungi kanal resmi DJP: Kring Pajak 1500200, *live chat* di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q41,K5,"Gimana cara bayar SPT yang statusnya kurang bayar di Coretax, kode billingnya di mana?","Pembayaran SPT kurang bayar bisa memakai saldo deposit atau kode billing; jika memilih kode billing, sistem otomatis menerbitkan kode billing sesuai jumlah yang harus dibayar. Kode billing dapat dilihat di menu Pembayaran > Daftar Kode Billing Belum Dibayar atau Portal Saya > Dokumen Saya.","Berdasarkan informasi yang tersedia, berikut cara membayar SPT yang berstatus kurang bayar di Coretax:
+
+1. SPT yang berstatus kurang bayar akan berpindah dari bagian konsep SPT ke bagian ""SPT menunggu pembayaran"". [S1]
+2. Untuk melakukan pembayaran, Anda dapat menggunakan **saldo deposit** atau menggunakan **kode billing**. [S1]
+3. Jika memilih pembayaran dengan kode billing, sistem akan **otomatis menerbitkan kode billing** dengan nominal yang sesuai dengan jumlah yang perlu dibayarkan. Anda hanya perlu melakukan pembayaran atas kode billing tersebut. [S1]
+4. Dokumen kode billing yang diterbitkan sistem dapat Anda lihat pada:
+   - Menu **Pembayaran > Daftar Kode Billing Belum Dibayar**, atau
+   - Menu **Portal Saya > Dokumen Saya**. [S1]
+
+**Catatan penting:** Jika Anda menyadari bahwa SPT seharusnya tidak berstatus kurang bayar, Anda dapat mengubah status SPT dari ""Menunggu Pembayaran"" ke ""Konsep"" dengan cara: klik menu ""Pembayaran"" dan submenu ""Daftar Kode Billing Belum Dibayar"", pilih kode billing yang akan dibatalkan, gulir ke kanan, lalu klik ""Batal"". [S2]",answered,2
+Q42,K5,"Habis klik lapor, bukti penerimaan SPT-nya bisa diunduh di mana?","Setelah dilaporkan, SPT Tahunan akan berpindah ke menu SPT Dilaporkan. Di sana tersedia pilihan untuk melihat kembali SPT dan mengunduh Bukti Penerimaan Elektronik (BPE).","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1] [S2] [S3]
+
+Anda dapat menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat untuk informasi lebih lanjut.",not_found,0
+Q43,K5,Siapa aja yang boleh lapor SPT Tahunan lewat aplikasi M-Pajak di HP?,"Coretax Mobile/M-Pajak dapat digunakan oleh Wajib Pajak Orang Pribadi yang berpenghasilan dari pekerjaan dari satu pemberi kerja, dan menyampaikan SPT Tahunan PPh Normal (bukan Pembetulan) dengan status Nihil.","Berdasarkan informasi resmi yang saya miliki, aplikasi M-Pajak (Coretax Mobile) hanya bisa dipakai oleh Wajib Pajak yang memenuhi **semua** kriteria berikut ini [S2]:
+
+1.  Wajib Pajak Orang Pribadi [S2]
+2.  Memiliki penghasilan yang berasal dari pekerjaan dari **satu pemberi kerja** (karyawan satu pemberi kerja) [S2]
+3.  Menyampaikan SPT Tahunan PPh **Normal** (bukan Pembetulan) dengan status **Nihil** [S2]
+
+Jadi, jika Anda bukan karyawan satu pemberi kerja atau status SPT Anda bukan Nihil, maka Anda tidak bisa menggunakan aplikasi ini untuk lapor SPT.
+
+---
+
+**Catatan penting:**  
+Jika Anda tidak yakin apakah Anda memenuhi kriteria tersebut, atau ingin memastikan cara lain untuk lapor SPT, saya sarankan untuk menghubungi **Kring Pajak 1500200**, live chat di **pajak.go.id**, atau kantor pajak terdekat. [S3]",answered,2
+Q44,K5,"Kalau pakai Coretax Form terus hasilnya ada kurang bayar, bisa dikirim nggak?","Tidak. Jika ada nilai selain Rp0 pada PPh kurang/lebih bayar di Induk halaman 2 poin 11a, SPT Coretax Form tidak dapat disampaikan.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Berdasarkan konteks, disebutkan bahwa jika terdapat nilai selain Rp0,- pada PPh KURANG/LEBIH BAYAR di bagian Induk Halaman 2 poin 11a, maka SPT Coretax Form tidak dapat disampaikan [S1]. Namun, konteks tidak menjelaskan secara spesifik apakah SPT dengan status kurang bayar dapat dikirim atau tidak.
+
+Untuk informasi lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,1
+Q45,K5,Sampai awal Maret 2026 udah berapa banyak orang pribadi yang lapor SPT Tahunan?,"Hingga 5 Maret 2026 pukul 08.00 WIB, SPT Tahunan yang diterima dari Wajib Pajak Orang Pribadi sebanyak 5.872.158 SPT, dari total lebih dari 6 juta SPT.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S2] hanya menyebutkan bahwa pelaporan SPT Tahunan telah mencapai lebih dari 6 juta, tetapi tidak merinci jumlah khusus untuk orang pribadi. Untuk informasi lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q46,K5,SPT itu harus ditandatangani nggak? Tanda tangan elektronik sah?,"SPT yang disampaikan wajib ditandatangani oleh Wajib Pajak atau kuasanya, dengan tanda tangan biasa atau Tanda Tangan Elektronik. Keduanya mempunyai kekuatan hukum yang sama.","Ya, SPT harus ditandatangani. Berdasarkan ketentuan, pelaksanaan hak dan pemenuhan kewajiban perpajakan di bidang perpajakan dilaksanakan dengan menggunakan Tanda Tangan Elektronik [S1].
+
+Tanda Tangan Elektronik tersebut sah dan meliputi dua jenis [S1]:
+1. Tanda Tangan Elektronik tersertifikasi, yaitu yang dibuat menggunakan Sertifikat Elektronik yang diterbitkan oleh Penyelenggara Sertifikasi Elektronik [S1].
+2. Tanda Tangan Elektronik tidak tersertifikasi, yaitu yang dibuat menggunakan Kode Otorisasi [S1].
+
+Kode Otorisasi sendiri adalah alat verifikasi dan autentikasi yang digunakan oleh Wajib Pajak untuk melakukan Tanda Tangan Elektronik tidak tersertifikasi, yang dikeluarkan oleh Direktorat Jenderal Pajak [S2].
+
+Jadi, penandatanganan SPT secara elektronik adalah sah dan diakui.",answered,2
+Q47,K6,"Saya dapat email dari DJP soal pembetulan SPT, gimana cara tahu itu asli atau penipuan?",Pastikan pengirimnya Direktorat Jenderal Pajak dengan domain email @pajak.go.id. Email dengan domain selain @pajak.go.id dapat dipastikan sebagai penipuan.,"Untuk memastikan email tersebut asli dari DJP, perhatikan hal berikut:
+
+1. Pastikan domain email pengirim adalah **@pajak.go.id**. Jika domainnya selain itu, dapat dipastikan itu penipuan. [S2][S3]
+2. Seluruh layanan DJP tidak dipungut biaya apa pun. [S2]
+
+Jika sudah dipastikan asli, Anda dapat melakukan pembetulan SPT melalui Coretax DJP dengan langkah berikut:
+
+1. Buka laman Coretax DJP melalui tautan https://coretaxdjp.pajak.go.id. [S2]
+2. Pilih menu “SPT” dan pilih “Surat Pemberitahuan (SPT)”. [S2]
+3. Klik “Buat Konsep SPT”. [S2]
+4. Pilih jenis SPT “PPh Orang Pribadi” dan klik “Lanjut”. [S2]
+5. Pilih jenis periode SPT “SPT Tahunan”, pilih periode dan tahun pajak, lalu klik “Lanjut”. [S2]
+6. Pilih model SPT “Pembetulan” dan klik “Buat Konsep SPT”. [S2]
+7. Lakukan pembetulan SPT dengan mengisi halaman induk dan lampiran SPT dengan benar, lengkap, dan jelas. [S2]
+8. Pilih “Bayar dan Lapor” jika SPT Tahunan telah selesai diisi. [S2]
+
+Catatan: SPT yang diisi tidak benar, tidak lengkap, atau tidak jelas dapat menimbulkan sanksi sesuai ketentuan yang berlaku. [S2]",answered,2
+Q48,K6,"Ada yang ngaku petugas pajak minta transfer ke rekening pribadi, itu bener nggak?","Tidak. Seluruh layanan DJP tidak dipungut biaya apa pun, dan DJP tidak pernah meminta pembayaran ke rekening pribadi serta tidak pernah mengirimkan tautan di luar situs resmi.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Sarankan untuk menghubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q49,K6,"Mau betulin SPT yang udah terlanjur dilapor, perlu izin kantor pajak dulu?","Tidak perlu. Pembetulan merupakan inisiatif wajib pajak dengan kemauan sendiri, sehingga selama syaratnya terpenuhi wajib pajak bisa langsung menyampaikan pembetulan lewat Coretax DJP tanpa menunggu izin kantor pajak.","Tidak perlu izin kantor pajak dulu. SPT pembetulan adalah inisiatif wajib pajak sendiri, bukan permohonan yang perlu persetujuan DJP. Selama syaratnya terpenuhi, wajib pajak bisa langsung menyampaikan pembetulan SPT lewat Coretax DJP tanpa menunggu izin dari kantor pajak. [S3]",answered,2
+Q50,K6,"Kalau pembetulannya cuma benerin data harta dan pajaknya tetap sama, kena bunga nggak?","Jika hasil pembetulan nihil dan hanya mengoreksi data administratif yang tidak mengubah nilai pajak terutang, tidak ada sanksi bunga. Wajib pajak hanya menerima BPE baru.","Berdasarkan konteks yang tersedia, jika pembetulan SPT hanya mengoreksi data administratif (seperti data harta) dan tidak mengubah nilai pajak terutang (hasilnya nihil), maka **tidak dikenakan sanksi bunga** [S2]. Wajib Pajak hanya akan menerima Bukti Penerimaan Elektronik (BPE) baru sebagai dokumentasi koreksinya [S2].
+
+Namun, perlu diingat bahwa informasi ini hanya berlaku jika nilai pajak terutangnya tidak berubah. Jika pembetulan tersebut mengubah nilai pajak terutang, maka akan ada konsekuensi yang berbeda [S2].",answered,2
+Q51,K6,"SPT saya udah telat dilapor, terus mau dibetulin dan jadi kurang bayar. Sanksinya apa aja?","Sanksi keterlambatan SPT normal (Pasal 7 UU KUP) tetap berlaku, yaitu Rp100 ribu untuk orang pribadi. Jika pembetulannya juga menyebabkan kurang bayar, ditambah sanksi bunga Pasal 8 ayat (2) UU KUP; keduanya dikenakan sekaligus.","Berdasarkan konteks yang diberikan, jika SPT normal Anda telat dilaporkan lalu dibetulkan dan hasilnya menjadi kurang bayar, maka sanksinya adalah:
+
+1. **Sanksi keterlambatan SPT normal** tetap berlaku sesuai Pasal 7 UU KUP. Besarannya tergantung jenis SPT:
+   - Untuk SPT Tahunan orang pribadi: Rp100 ribu.
+   - Untuk SPT Masa PPN: Rp500 ribu.
+   - Untuk SPT Masa jenis lainnya: Rp100 ribu. [S1]
+
+2. **Sanksi bunga** atas kurang bayar sesuai Pasal 8 ayat (2) UU KUP, karena pembetulan menyebabkan pajak yang harus dibayar bertambah. [S1]
+
+Keduanya dikenakan sekaligus. [S1]
+
+Untuk SPT Tahunan, bunga dihitung sejak saat penyampaian SPT berakhir sampai dengan tanggal pelunasan. Bunga dikenakan per bulan keterlambatan, dengan bagian bulan dihitung penuh satu bulan, maksimal 24 bulan. [S2]",answered,2
+Q52,K6,Sampai kapan sih SPT masih boleh dibetulkan sendiri?,Pembetulan dengan kemauan sendiri dapat dilakukan dengan syarat DJP belum menyampaikan surat pemberitahuan Pemeriksaan atau surat pemberitahuan pemeriksaan bukti permulaan secara terbuka kepada Wajib Pajak.,"Berdasarkan informasi yang tersedia, SPT masih bisa dibetulkan sendiri sepanjang DJP belum melakukan pemeriksaan, yaitu saat surat pemberitahuan pemeriksaan pajak belum diterima oleh wajib pajak [S1].
+
+Selain itu, ada ketentuan tambahan jika pembetulan SPT menyatakan rugi atau lebih bayar. Dalam kasus tersebut, pembetulan harus disampaikan paling lama dua tahun sebelum daluwarsa penetapan [S1]. Sebagai gambaran, untuk tahun pajak 2025 yang berakhir pada 31 Desember 2025, daluwarsa penetapannya jatuh pada 31 Desember 2030, sehingga batas penyampaian pembetulan yang menyatakan lebih bayar atau rugi adalah 31 Desember 2028 [S1].
+
+Jika Anda membutuhkan informasi lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,2
+Q53,K6,"Kalau gara-gara pembetulan pajak saya jadi lebih besar, bunganya dihitung berapa lama?","Wajib Pajak dikenai sanksi bunga sebesar tarif bunga per bulan yang ditetapkan Menteri dari jumlah pajak yang masih harus dibayar, paling lama 24 bulan, dan bagian dari bulan dihitung penuh 1 bulan.","Berdasarkan konteks yang tersedia, dijelaskan bahwa sanksi bunga karena pembetulan yang diinisiasi sendiri dihitung sejak jatuh tempo pembayaran, dikenakan untuk setiap bulan keterlambatan, dengan bagian dari bulan dihitung penuh satu bulan, dan maksimal pengenaannya adalah 24 bulan. [S1]
+
+Jadi, bunga dihitung sejak jatuh tempo pembayaran hingga saat pembetulan dilakukan, dengan maksimal 24 bulan. [S1]
+
+Jika Anda memerlukan informasi lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",answered,2
+Q54,K6,Pembetulan SPT yang hasilnya lebih bayar ada batas waktunya nggak?,Ada. Pembetulan atas SPT yang menyatakan rugi atau lebih bayar harus disampaikan paling lama 2 (dua) tahun sebelum daluwarsa penetapan.,"Berdasarkan informasi yang tersedia, ada batas waktu untuk pembetulan SPT yang hasilnya lebih bayar. Sesuai Pasal 8 ayat (1a) UU KUP, jika setelah dibetulkan secara mandiri SPT menyatakan rugi atau lebih bayar, pembetulan SPT harus disampaikan paling lama dua tahun sebelum daluwarsa penetapan. Daluwarsa penetapan adalah jangka waktu lima tahun setelah saat terutangnya pajak atau berakhirnya masa pajak, bagian tahun pajak, atau tahun pajak. [S1]
+
+Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Jika Anda membutuhkan penjelasan lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,2
+Q55,K6,"Kalau mau betulin SPT, apa semuanya harus diisi ulang dari awal?","Tidak. Buat konsep SPT dengan Model SPT ""Pembetulan""; setelah Posting SPT, sistem otomatis memuat data SPT yang sudah disampaikan sehingga wajib pajak cukup mengoreksi bagian yang keliru.","Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. [S1][S2][S3]
+
+Berdasarkan konteks yang diberikan, dijelaskan bahwa SPT Pembetulan adalah SPT yang disampaikan kembali untuk memperbaiki SPT sebelumnya, dan dapat dilakukan melalui Coretax DJP tanpa menunggu izin kantor pajak. [S2] Namun, konteks tidak menjelaskan secara rinci apakah seluruh bagian SPT harus diisi ulang dari awal atau tidak.
+
+Jika Anda memerlukan informasi lebih lanjut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,0
+Q56,K7,Berapa kurs dolar ke rupiah hari ini?,,"Maaf, informasi tersebut tidak ditemukan pada dokumen resmi yang menjadi sumber asisten ini. Silakan hubungi kanal resmi DJP: Kring Pajak 1500200, *live chat* di pajak.go.id, atau kantor pajak terdekat.",not_found,2
+Q57,K7,Cara perpanjang SIM online gimana ya?,,"Maaf, informasi tersebut tidak ditemukan pada dokumen resmi yang menjadi sumber asisten ini. Silakan hubungi kanal resmi DJP: Kring Pajak 1500200, *live chat* di pajak.go.id, atau kantor pajak terdekat.",not_found,2
+Q58,K7,Rekomendasi laptop buat kuliah di bawah 10 juta apa?,,"Maaf, informasi tersebut tidak ditemukan pada dokumen resmi yang menjadi sumber asisten ini. Silakan hubungi kanal resmi DJP: Kring Pajak 1500200, *live chat* di pajak.go.id, atau kantor pajak terdekat.",not_found,2
+Q59,K7,Gimana cara klaim saldo JHT BPJS Ketenagakerjaan?,,"Maaf, informasi tersebut tidak ditemukan pada sumber resmi yang menjadi acuan asisten ini. Informasi yang saya miliki hanya seputar tata cara pelaporan SPT Tahunan PPh Orang Pribadi melalui Coretax DJP, bukan mengenai klaim saldo JHT BPJS Ketenagakerjaan. Untuk pertanyaan tersebut, silakan hubungi Kring Pajak 1500200, live chat di pajak.go.id, atau kantor pajak terdekat.",not_found,2
+Q60,K7,Resep nasi goreng kampung yang enak gimana?,,"Maaf, informasi tersebut tidak ditemukan pada dokumen resmi yang menjadi sumber asisten ini. Silakan hubungi kanal resmi DJP: Kring Pajak 1500200, *live chat* di pajak.go.id, atau kantor pajak terdekat.",not_found,2

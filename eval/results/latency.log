@@ -1,0 +1,2 @@
+{'k': 3, 'median_ms': 11654.5, 'mean_ms': 16226, 'p90_ms': 37255, 'memenuhi_target_10s': False}
+{'k': 5, 'median_ms': 6343.0, 'mean_ms': 13575, 'p90_ms': 38838, 'memenuhi_target_10s': True}

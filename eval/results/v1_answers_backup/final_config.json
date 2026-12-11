@@ -1,0 +1,25 @@
+{
+  "TOP_K": 5,
+  "CHROMA_COLLECTION": "spt_c1200",
+  "SCORE_THRESHOLD": 0.830904,
+  "metrik": {
+    "faithfulness": 0.5753657958203413,
+    "answer_relevancy": 0.5814733854786661,
+    "manual_accuracy": 69.16666666666667,
+    "median_latency_ms": 4385.5
+  },
+  "semua_k": {
+    "3": {
+      "faithfulness": 0.47569264069264067,
+      "answer_relevancy": 0.5547392590320974,
+      "manual_accuracy": 61.66666666666667,
+      "median_latency_ms": 5084.5
+    },
+    "5": {
+      "faithfulness": 0.5753657958203413,
+      "answer_relevancy": 0.5814733854786661,
+      "manual_accuracy": 69.16666666666667,
+      "median_latency_ms": 4385.5
+    }
+  }
+}

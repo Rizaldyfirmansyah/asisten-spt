@@ -1,0 +1,90 @@
+{
+  "panduan": [
+    {
+      "id": 1,
+      "judul": "SPT Tahunan OP Karyawan",
+      "deskripsi": "Panduan pelaporan SPT Tahunan bagi karyawan dengan bukti potong dari pemberi kerja.",
+      "langkah": [
+        {
+          "urutan": 1,
+          "judul": "Aktivasi akun Coretax",
+          "isi": "Buka https://coretaxdjp.pajak.go.id, lalu pada laman login klik Aktivasi Akun Wajib Pajak. Pada laman Permintaan Akses Digital, isikan NIK, email, dan nomor telepon yang sudah terdaftar dalam administrasi perpajakan. Pada tampilan Verifikasi Identitas, ambil foto selfie dan klik Verifikasi, lalu centang pernyataan dan klik Simpan. Setelah tersimpan, login ke Coretax dengan NIK/NPWP 16 digit dan password yang diterima melalui email saat aktivasi.",
+          "sumber_id": "D15"
+        },
+        {
+          "urutan": 2,
+          "judul": "Buat dan validasi Kode Otorisasi DJP",
+          "isi": "Klik modul Portal Saya, pilih Permintaan Kode Otorisasi/Sertifikat Elektronik, pilih Kode Otorisasi DJP, buat passphrase, centang Pernyataan, lalu klik Simpan sampai muncul notifikasi Sertifikat Digital Berhasil Dibuat. Passphrase minimal 8 karakter dan memuat minimal 1 huruf besar, 1 huruf kecil, 1 angka, dan 1 karakter khusus. Untuk validasi, buka Portal Saya, Profil Saya, Nomor Identifikasi Eksternal, lalu tab Sertifikat Digital dan pastikan status VALID; jika INVALID, klik Periksa Status, refresh browser, lalu klik Menghasilkan. Langkah ini hanya perlu dilakukan jika Anda belum memiliki Kode Otorisasi DJP atau lupa passphrase-nya.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 3,
+          "judul": "Unduh bukti pemotongan",
+          "isi": "Klik menu eBUPOT, lalu sub menu Bukti Potong Saya, dan pilih Jenis Bukti Potong, misalnya BP A1 - Bukti Pemotongan A1 Masa Pajak Terakhir bagi pegawai swasta. Pilih Masa Pajak dan Tahun Pajak diterbitkannya bukti pemotongan, lalu klik Cari; gunakan tombol Refresh jika bupot tidak muncul. Gunakan tombol Mata untuk melihat detail dan tombol PDF untuk mengunduh bupot. Langkah ini opsional, berguna untuk melihat kode objek pajak atau detail penghasilan. Alternatif menurut dokumen Tata Cara Pelaporan (D03): Wajib Pajak dapat mengunduh sendiri dokumen bukti potong yang sudah diterbitkan pemotong pajak lewat Portal Saya, lalu Dokumen Saya.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 4,
+          "judul": "Periksa isi bukti pemotongan",
+          "isi": "Pastikan seluruh isian pada bukti pemotongan 1721-A1 atau 1721-A2 telah benar, termasuk penghasilan bruto, pengurang penghasilan, dan PPh Pasal 21 yang telah dipotong. Jika terdapat kesalahan penghitungan atau pengisian, Anda dapat meminta pemberi kerja melakukan pembetulan bukti pemotongan. Jika bukti pemotongan dalam kondisi lebih potong, berkoordinasilah dengan pemberi kerja terlebih dahulu.",
+          "sumber_id": "D19"
+        },
+        {
+          "urutan": 5,
+          "judul": "Buat konsep SPT",
+          "isi": "Sebelum membuat konsep, pastikan Data Unit Keluarga di Profil Saya sudah sesuai, karena data keluarga tidak bisa diubah langsung di SPT Tahunan. Pilih menu SPT, submenu Surat Pemberitahuan (SPT), pastikan berada di konsep SPT, lalu klik Buat Konsep SPT; jika konsep dengan jenis dan masa pajak yang sama sudah ada, langsung edit konsep tersebut. Pilih jenis SPT PPh Orang Pribadi, klik Lanjut, pilih SPT Tahunan dengan periode dan tahun pajak yang dilaporkan (misalnya Januari - Desember 2025), klik Lanjut, pilih Model SPT Normal, lalu klik Buat Konsep SPT. Klik tombol Pensil pada konsep yang berhasil dibuat untuk mulai mengisi SPT.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 6,
+          "judul": "Lengkapi Header dan klik Posting SPT",
+          "isi": "Pada bagian Header, pilih metode Pencatatan jika hanya menerima penghasilan sehubungan pekerjaan, lalu pilih sumber penghasilan Pekerjaan. Klik tombol Posting SPT untuk menarik data harta, hutang, anggota keluarga, bukti potong PPh, dan pembayaran yang ada di sistem Coretax; Posting SPT wajib dilakukan sebelum pengisian SPT. Identitas Wajib Pajak terisi otomatis berdasarkan Profil Wajib Pajak, jadi periksa kembali kebenarannya.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 7,
+          "judul": "Isi Induk SPT bagian B sampai J",
+          "isi": "Di bagian B. Ikhtisar Penghasilan Neto, pilih Ya pada pertanyaan terkait penghasilan dalam negeri dari pekerjaan dan jawab pertanyaan lain sesuai kondisi Anda. Di bagian C, pilih PTKP sesuai kondisi 1 Januari, lalu di bagian D. Kredit Pajak pilih Ya pada pertanyaan 10a agar sistem menampilkan total kredit pajak dari L-1 Bagian E. Bagian F hanya untuk SPT Pembetulan, bagian G hanya aktif jika Lebih Bayar, dan karyawan murni dapat memilih Tidak pada pertanyaan 13a, 13b, dan 13c di bagian H. Jawab bagian I. Pernyataan Transaksi Lainnya (misalnya Ya jika memiliki hutang) dan bagian J. Lampiran Tambahan sesuai kondisi Anda.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 8,
+          "judul": "Verifikasi dan perbarui Lampiran L-1",
+          "isi": "Pilih Lampiran L-1, lalu rekam harta yang dimiliki per 31 Desember dengan tombol + Tambah dan klik Simpan; tahun perolehan kas dan setara kas diisi dengan tahun pelaporan SPT. Rekam utang yang masih harus dibayar per 31 Desember dengan + Tambah, dan perbarui saldo utang dari SPT tahun sebelumnya dengan tombol Pensil. Daftar Anggota Keluarga, Penghasilan Neto Dalam Negeri Dari Pekerjaan, dan Daftar Bukti Pemotongan/Pemungutan PPh terisi otomatis, tetapi tambahkan penghasilan pekerjaan lain yang tidak terprepopulasi. Klik Simpan Konsep, lalu scroll ke atas dan klik Induk untuk kembali ke Induk SPT.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 9,
+          "judul": "Cek status SPT dan klik Bayar dan Lapor",
+          "isi": "Periksa nilai 11a PPh Kurang/Lebih Bayar di Induk SPT: positif berarti kurang bayar, negatif berarti lebih bayar, dan Rp0 berarti nihil. Scroll ke bagian K. Pernyataan, centang kotak persetujuan, klik Simpan Konsep, lalu klik Bayar dan Lapor dan tutup jendela Pemberitahuan setelah membacanya. Jika status Lebih Bayar, teliti kembali konsep SPT karena pelaporannya memulai proses penelitian atau pemeriksaan yang tidak bisa dibatalkan begitu saja.",
+          "sumber_id": "D02"
+        },
+        {
+          "urutan": 10,
+          "judul": "Tanda tangani SPT",
+          "isi": "Pilih Kode Otorisasi DJP dan ketik Passphrase yang telah dibuat sebelumnya. Pilih Konfirmasi Tanda Tangan, lalu pilih Simpan.",
+          "sumber_id": "D03"
+        },
+        {
+          "urutan": 11,
+          "judul": "Bayar jika kurang bayar",
+          "isi": "SPT yang berstatus kurang bayar akan pindah dari bagian konsep SPT ke SPT menunggu pembayaran. Pembayaran dapat menggunakan saldo deposit atau kode billing yang diterbitkan otomatis oleh sistem sesuai jumlah yang perlu dibayarkan. Kode billing dapat dilihat di menu Pembayaran > Daftar Kode Billing Belum Dibayar atau Portal Saya > Dokumen Saya; klik tombol Refresh untuk menampilkan data.",
+          "sumber_id": "D01"
+        },
+        {
+          "urutan": 12,
+          "judul": "Cek SPT Dilaporkan dan Bukti Penerimaan Elektronik",
+          "isi": "Setelah SPT dilaporkan, halaman otomatis berpindah ke modul SPT, menu SPT Dilaporkan. Di sana tersedia pilihan untuk melihat kembali SPT yang telah dilaporkan, melihat Bukti Penerimaan Elektronik (BPE), mengirim ulang BPE ke email, dan mengunduh PDF induk SPT Tahunan PPh.",
+          "sumber_id": "D02"
+        }
+      ],
+      "ringkasan": [
+        "Siapkan akun Coretax yang aktif dan Kode Otorisasi DJP berstatus VALID sebelum melapor.",
+        "Bukti potong dari pemberi kerja terisi otomatis, tetapi Anda tetap wajib memverifikasi kebenarannya (self-assessment).",
+        "Klik Posting SPT sebelum mengisi, lalu cek nilai 11a: 0 nihil, positif kurang bayar, negatif lebih bayar.",
+        "Batas akhir lapor SPT dan setor kurang bayar adalah 31 Maret (3 bulan setelah akhir tahun pajak).",
+        "SPT yang selesai dilaporkan muncul di menu SPT Dilaporkan beserta Bukti Penerimaan Elektronik (BPE)."
+      ]
+    }
+  ]
+}

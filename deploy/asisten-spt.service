@@ -1,0 +1,16 @@
+[Unit]
+Description=Asisten SPT Coretax API
+After=network.target
+
+[Service]
+User=asisten
+WorkingDirectory=/opt/asisten-spt/backend
+# --workers 1: the embedding model is loaded once per process (SRS §15)
+# --proxy-headers: real client IP behind Nginx, needed for the per-IP rate limit
+ExecStart=/opt/asisten-spt/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

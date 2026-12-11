@@ -1,0 +1,9 @@
+# Runtime only, no torch: for low-RAM hosts with EMBED_BACKEND=hf (STB, 1 GB RAM). Index is built on another machine.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy>=2.0
+httpx>=0.27
+slowapi>=0.1.9
+chromadb>=0.5
